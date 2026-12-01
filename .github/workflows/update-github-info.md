@@ -8,7 +8,9 @@ permissions:
   contents: read
   pull-requests: read
   issues: read
-engine: copilot
+engine:
+  id: copilot
+  copilot-sdk: true
 network:
   allowed:
     - github
@@ -18,6 +20,8 @@ tools:
     allowed:
       - list_pull_requests
       - pull_request_read
+  edit: {}
+  web-fetch: {}
 safe-outputs:
   create-pull-request:
     title-prefix: "[ai] "
