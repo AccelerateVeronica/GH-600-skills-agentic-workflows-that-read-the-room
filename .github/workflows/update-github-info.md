@@ -14,6 +14,7 @@ engine:
 network:
   allowed:
     - github
+    - github.blog
     - awesome-copilot.github.com
 tools:
   github:
