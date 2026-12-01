@@ -14,6 +14,7 @@ engine:
 network:
   allowed:
     - github
+    - awesome-copilot.github.com
 tools:
   github:
     mode: gh-proxy
@@ -48,6 +49,7 @@ Then, fetch the latest information from GitHub's official sources:
 
 1. **GitHub Blog Latest Posts**: Fetch https://github.blog/latest/
 2. **GitHub Changelog**: Fetch https://github.blog/changelog/
+3. **Awesome Copilot Workflows**: Fetch https://awesome-copilot.github.com/workflows/
 
 ## Task
 
