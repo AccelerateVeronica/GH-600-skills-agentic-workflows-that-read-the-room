@@ -14,6 +14,8 @@ engine:
 network:
   allowed:
     - github
+    - github.blog
+    - awesome-copilot.github.com
 tools:
   github:
     mode: gh-proxy
@@ -48,18 +50,20 @@ Then, fetch the latest information from GitHub's official sources:
 
 1. **GitHub Blog Latest Posts**: Fetch https://github.blog/latest/
 2. **GitHub Changelog**: Fetch https://github.blog/changelog/
+3. **Awesome Copilot Workflows**: Fetch https://awesome-copilot.github.com/workflows/
 
 ## Task
 
-Based on the latest GitHub Blog and Changelog content, update the file `site/content/github-info.md` with:
+Based on the latest GitHub Blog, Changelog, and Awesome Copilot Workflows content, update the file `site/content/github-info.md` with:
 
 - Recent GitHub features and improvements
 - Notable bug fixes and updates
 - Key announcements from the GitHub Blog
+- Notable Copilot workflows from Awesome Copilot
 
 Follow these guidelines:
 - Keep summaries short and practical
-- Always mention the source (GitHub Blog or GitHub Changelog)
+- Always mention the source (GitHub Blog, GitHub Changelog, or Awesome Copilot Workflows)
 - Help developers learn GitHub faster through these updates
 - Format updates to match the existing style in the file
 
